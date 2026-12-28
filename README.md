@@ -1,29 +1,29 @@
-<img src="banniere.gif" alt="leakmypotat0, analyse de malware et développement" width="100%">
+<p><img src="banniere.gif" alt="leakmypotat0, analyse de malware et développement" width="100%"></p>
 
-Je fais deux choses : je démonte des malwares pour comprendre ce qu'ils volent et comment les détecter, et je développe des applications web.
+Je démonte des malwares pour comprendre comment les détecter, et je développe des applications web.
 
-### Développement
+## Développement
 
-| Projet | Technologies |
-| --- | --- |
-| Application client-serveur en temps réel, avec sessions et authentification | Bun, WebSockets, MongoDB |
-| Veille financière automatisée, 5 rapports générés par jour | Next.js, Gemini API, Vercel Cron |
-| Blog de recherche bilingue, avec pages pré-rendues | React, Vite, Tailwind |
+<p><img src="stack.svg" alt="JavaScript, Python, Bash, React, Next.js, Express, Bun, MongoDB, Tailwind, Vite, Git" width="520"></p>
 
-**Langages et outils :** JavaScript, Python, Bash, SQL, React, Next.js, Express, Bun, MongoDB, Git
+**Application temps réel**<br>
+Client-serveur avec sessions et authentification.<br>
+`Bun` `WebSockets` `MongoDB`
 
-### Analyse de malware
+**Veille financière automatisée**<br>
+Cinq rapports générés chaque jour.<br>
+`Next.js` `Gemini API` `Vercel Cron`
 
-| Malware | Technologie | En une phrase |
-| --- | --- | --- |
-| Krusty Stealer | Java, Node.js | Un faux Java Updater qui vole les comptes et prend le contrôle du PC |
-| MirrorStealer | Electron, bytecode V8 | Un faux composant Microsoft qui piège les wallets crypto |
-| Vamp Stealer | Electron | Un faux service Microsoft qui vole les comptes et prend la main sur le PC |
-| Hades Stealer | Electron, bytecode V8 | Une fausse appli de soirée film qui cache un contrôle à distance |
-| Crave Stealer | Binaire natif | Un programme Microsoft légitime détourné pour charger un voleur |
+**Blog de recherche bilingue**<br>
+Pages pré-rendues, en français et en anglais.<br>
+`React` `Vite` `Tailwind`
 
-**Statique :** Malcat, Detect It Easy, JADX, dnSpy, PyInstxtractor<br>
-**Dynamique :** Tria.ge, Any.run, Windows Sandbox, HTTP Toolkit, Wireshark<br>
-**Détection :** YARA, Sigma, MITRE ATT&CK
+## Analyse de malware
 
-Aucun malware n'est partagé ici.
+- **Krusty Stealer** : faux Java Updater, vol de comptes et contrôle à distance
+- **MirrorStealer** : faux composant Microsoft, vol de wallets crypto
+- **Vamp Stealer** : faux service Microsoft, prise en main du PC en direct
+- **Hades Stealer** : fausse appli de soirée film, bureau caché à distance
+- **Crave Stealer** : programme Microsoft détourné pour charger un voleur
+
+`Malcat` `Detect It Easy` `JADX` `dnSpy` `Tria.ge` `Any.run` `HTTP Toolkit` `Wireshark` `YARA` `Sigma`

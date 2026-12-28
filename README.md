@@ -1,8 +1,18 @@
-<img src="banniere.gif" alt="leakmypotat0, analyse de malware, reverse et détection" width="100%">
+<img src="banniere.gif" alt="leakmypotat0, analyse de malware et développement" width="100%">
 
-J'analyse des malwares récents, surtout des infostealers et des RAT vendus comme service. Je les démonte pour comprendre ce qu'ils volent, comment ils parlent à leur serveur, et comment les détecter.
+Je fais deux choses : je démonte des malwares pour comprendre ce qu'ils volent et comment les détecter, et je développe des applications web.
 
-### Malwares analysés
+### Développement
+
+| Projet | Technologies |
+| --- | --- |
+| Application client-serveur en temps réel, avec sessions et authentification | Bun, WebSockets, MongoDB |
+| Veille financière automatisée, 5 rapports générés par jour | Next.js, Gemini API, Vercel Cron |
+| Blog de recherche bilingue, avec pages pré-rendues | React, Vite, Tailwind |
+
+**Langages et outils :** JavaScript, Python, Bash, SQL, React, Next.js, Express, Bun, MongoDB, Git
+
+### Analyse de malware
 
 | Malware | Technologie | En une phrase |
 | --- | --- | --- |
@@ -12,13 +22,8 @@ J'analyse des malwares récents, surtout des infostealers et des RAT vendus comm
 | Hades Stealer | Electron, bytecode V8 | Une fausse appli de soirée film qui cache un contrôle à distance |
 | Crave Stealer | Binaire natif | Un programme Microsoft légitime détourné pour charger un voleur |
 
-Pour chacun : chaîne d'infection, indicateurs de compromission, MITRE ATT&CK, détection et remédiation.
+**Statique :** Malcat, Detect It Easy, JADX, dnSpy, PyInstxtractor<br>
+**Dynamique :** Tria.ge, Any.run, Windows Sandbox, HTTP Toolkit, Wireshark<br>
+**Détection :** YARA, Sigma, MITRE ATT&CK
 
-### Outils
-
-- **Analyse statique :** Malcat, Detect It Easy, JADX, dnSpy, PyInstxtractor
-- **Analyse dynamique :** Tria.ge, Any.run, Windows Sandbox, HTTP Toolkit
-- **Détection :** YARA, Sigma
-- **Réseau et code :** Wireshark, Python, JavaScript, Bash
-
-Aucun malware n'est partagé ici. Mes analyses servent à détecter et à se protéger.
+Aucun malware n'est partagé ici.

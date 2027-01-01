@@ -18,4 +18,12 @@ Cinq rapports générés chaque jour.<br>
 Pages pré-rendues, en français et en anglais.<br>
 `React` `Vite` `Tailwind`
 
+## Analyse de malware
+
+- **Krusty Stealer** : faux Java Updater, vol de comptes et contrôle à distance
+- **MirrorStealer** : faux composant Microsoft, vol de wallets crypto
+- **Vamp Stealer** : faux service Microsoft, prise en main du PC en direct
+- **Hades Stealer** : fausse appli de soirée film, bureau caché à distance
+- **Crave Stealer** : programme Microsoft détourné pour charger un voleur
+
 `Malcat` `Detect It Easy` `JADX` `dnSpy` `Tria.ge` `Any.run` `HTTP Toolkit` `Wireshark` `YARA` `Sigma`
